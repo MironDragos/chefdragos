@@ -32,7 +32,7 @@ export async function getRecipeFromMistral(ingredientsArr) {
     
 
     const payload = {
-        model: "meta-llama/Meta-Llama-3-8B-Instruct", 
+        model: "meta-llama/Llama-3.1-8B-Instruct",
         messages: [
             { role: "system", content: SYSTEM_PROMPT },
             { role: "user", content: `I have ${ingredientsString}. Please give me a recipe you'd recommend I make!` },
